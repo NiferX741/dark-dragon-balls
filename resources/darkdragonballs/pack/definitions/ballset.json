@@ -1,0 +1,20 @@
+{
+  "asset_definition": "dark_ballset",
+  "blocks": {
+    "1": "dball1_dark",
+    "2": "dball2_dark",
+    "3": "dball3_dark",
+    "4": "dball4_dark",
+    "5": "dball5_dark",
+    "6": "dball6_dark",
+    "7": "dball7_dark"
+  },
+  "copies": 1,
+  "dimensions": [
+    "dragonminez:otherworld"
+  ],
+  "display_name": "Dragon Ball des Ténèbres",
+  "id": "dark",
+  "spawn_range": 800,
+  "summon_radius": 5
+}

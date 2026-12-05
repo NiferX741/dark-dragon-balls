@@ -1,0 +1,7 @@
+{
+  "animation": "dragonminez:animations/entity/dragon/shenron.animation.json",
+  "id": "dark_shenron",
+  "model": "dragonminez:geo/entity/dragon/shenron.geo.json",
+  "renderer_type": "default",
+  "texture": "darkdragonballs:textures/entity/dragon/dark_shenron.png"
+}

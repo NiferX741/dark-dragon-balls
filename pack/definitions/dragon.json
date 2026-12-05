@@ -1,0 +1,13 @@
+{
+  "asset_definition": "dark_shenron",
+  "ball_set": "dark",
+  "dimensions": [
+    "dragonminez:otherworld"
+  ],
+  "entity_height": 17.0,
+  "entity_registry_name": "dark_shenron",
+  "entity_width": 3.0,
+  "id": "dark_shenron",
+  "wish_count": 4,
+  "wish_screen_id": "dark_shenron"
+}

@@ -1,0 +1,164 @@
+{
+  "dragon": "dark_shenron",
+  "wishes": [
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.senzu.desc",
+      "items": [
+        {
+          "count": 96,
+          "itemId": "dragonminez:senzu_bean",
+          "itemType": "generic_item"
+        }
+      ],
+      "name": "wish.darkshenron.senzu.name"
+    },
+    {
+      "type": "attributes",
+      "amount": 250,
+      "description": "wish.darkshenron.attributes.desc",
+      "name": "wish.darkshenron.attributes.name"
+    },
+    {
+      "type": "attributepoints",
+      "amount": 40,
+      "description": "wish.darkshenron.attributepoints.desc",
+      "name": "wish.darkshenron.attributepoints.name"
+    },
+    {
+      "type": "revive",
+      "description": "wish.darkshenron.revive.desc",
+      "maxTargets": 6,
+      "name": "wish.darkshenron.revive.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.materials.desc",
+      "items": [
+        {
+          "count": 128,
+          "itemId": "dragonminez:kikono_shard",
+          "itemType": "generic_item"
+        },
+        {
+          "count": 256,
+          "itemId": "minecraft:iron_ingot",
+          "itemType": "generic_item"
+        },
+        {
+          "count": 64,
+          "itemId": "minecraft:diamond",
+          "itemType": "generic_item"
+        },
+        {
+          "count": 16,
+          "itemId": "minecraft:netherite_ingot",
+          "itemType": "generic_item"
+        }
+      ],
+      "name": "wish.darkshenron.materials.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.mightfruit.desc",
+      "items": [
+        {
+          "count": 48,
+          "itemId": "dragonminez:might_tree_fruit",
+          "itemType": "generic_item"
+        }
+      ],
+      "name": "wish.darkshenron.mightfruit.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.invincible.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:invencible_armor_helmet", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_armor_chestplate", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_armor_leggings", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_armor_boots", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.invincible.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.invincible_blue.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:invencible_blue_armor_helmet", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_blue_armor_chestplate", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_blue_armor_leggings", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:invencible_blue_armor_boots", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.invincible_blue.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.strongest.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:strongest_armor_chestplate", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:strongest_armor_leggings", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:strongest_armor_boots", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.strongest.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.pothala.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:pothala_pair", "itemType": "generic_item" },
+        { "count": 1, "itemId": "dragonminez:green_pothala_pair", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.pothala.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.bravesword.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:brave_sword", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.bravesword.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.frieza.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:frieza_capsule", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.frieza.name"
+    },
+    {
+      "type": "item_list_wish",
+      "description": "wish.darkshenron.ship.desc",
+      "items": [
+        { "count": 1, "itemId": "dragonminez:saiyan_ship", "itemType": "generic_item" }
+      ],
+      "name": "wish.darkshenron.ship.name"
+    },
+    {
+      "type": "passivereset",
+      "description": "wish.darkshenron.racialskillreset.desc",
+      "name": "wish.darkshenron.racialskillreset.name"
+    },
+    {
+      "type": "recustomize",
+      "description": "wish.darkshenron.customization.desc",
+      "name": "wish.darkshenron.customization.name"
+    },
+    {
+      "type": "relocatestats",
+      "description": "wish.darkshenron.relocatestats.desc",
+      "name": "wish.darkshenron.relocatestats.name"
+    },
+    {
+      "type": "changedifficulty",
+      "description": "wish.darkshenron.changedifficulty.desc",
+      "name": "wish.darkshenron.changedifficulty.name"
+    },
+    {
+      "type": "resetstory",
+      "description": "wish.darkshenron.resetstory.desc",
+      "name": "wish.darkshenron.resetstory.name"
+    }
+  ]
+}

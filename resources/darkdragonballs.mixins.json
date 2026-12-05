@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.darkdragonballs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "HellSpawnMixin",
+    "PackInstallMixin"
+  ],
+  "client": [
+    "RadarHellMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

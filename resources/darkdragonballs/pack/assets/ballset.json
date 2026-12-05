@@ -1,0 +1,8 @@
+{
+  "animation": "dragonminez:animations/block/dball.animation.json",
+  "flat_texture_prefix": "darkdragonballs:block/custom/dballdark",
+  "geo_model": "dragonminez:geo/block/dball.geo.json",
+  "geo_texture_prefix": "darkdragonballs:textures/block/custom/dballdark",
+  "id": "dark_ballset",
+  "inventory_texture_format": "darkdragonballs:item/dball%d_dark"
+}
