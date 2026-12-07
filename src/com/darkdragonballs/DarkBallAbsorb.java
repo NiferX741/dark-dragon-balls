@@ -17,7 +17,7 @@ import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 public final class DarkBallAbsorb {
-    public static final String EFFECT = "darkball";
+    public static final String EFFECT_PREFIX = "darkball";
     public static final double POWER = 1.5D;
     /** Ten minutes, in the same ticks DragonMineZ uses for stat effects. */
     public static final int DURATION_TICKS = 10 * 60 * 20;
@@ -42,7 +42,13 @@ public final class DarkBallAbsorb {
                 player.m_5661_(Component.m_237115_("message.darkdragonballs.absorb_evil_only"), true);
                 return;
             }
-            data.getEffects().addEffect(EFFECT, POWER, DURATION_TICKS);
+            int stars = ballStars(event.getItemStack());
+            var effects = data.getEffects();
+            effects.removeEffect(EFFECT_PREFIX);
+            for (int star = 1; star <= 7; star++) {
+                effects.removeEffect(effectId(star));
+            }
+            effects.addEffect(effectId(stars), POWER, DURATION_TICKS);
             if (!player.m_7500_()) {
                 event.getItemStack().m_41774_(1);
             }
@@ -57,6 +63,33 @@ public final class DarkBallAbsorb {
             return;
         }
         event.getToolTip().add(Component.m_237115_("tooltip.darkdragonballs.absorb").m_130940_(ChatFormatting.DARK_RED));
+    }
+
+    public static String effectId(int stars) {
+        return EFFECT_PREFIX + stars;
+    }
+
+    public static int starsOf(String effectName) {
+        if (effectName == null || !effectName.startsWith(EFFECT_PREFIX)) {
+            return 0;
+        }
+        if (effectName.length() == EFFECT_PREFIX.length()) {
+            return 4;
+        }
+        try {
+            int stars = Integer.parseInt(effectName.substring(EFFECT_PREFIX.length()));
+            return stars >= 1 && stars <= 7 ? stars : 0;
+        } catch (NumberFormatException ignored) {
+            return 0;
+        }
+    }
+
+    private static int ballStars(ItemStack stack) {
+        if (stack.m_41720_() instanceof BlockItem blockItem
+                && blockItem.m_40614_() instanceof DragonBallBlock ball) {
+            return ball.getBallType().getStars();
+        }
+        return 1;
     }
 
     private static boolean isDarkBall(ItemStack stack) {
